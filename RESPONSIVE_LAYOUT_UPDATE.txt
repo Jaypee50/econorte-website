@@ -1,0 +1,38 @@
+ECO NORTE — RESPONSIVE LAYOUT UPDATE
+Build: v14
+
+This update improves the existing Eco Norte website layout for desktop, tablet,
+and mobile screens. It preserves the existing user registration/login system,
+account sessions, saved learning progress, and neutral AI assistant messaging.
+
+Responsive improvements include:
+- All screen sizes: navigation is hidden behind the same 50px square hamburger button. The button opens a dropdown menu on desktop, tablet, and mobile. This Build 15 behavior supersedes the earlier desktop-horizontal navigation description.
+- The mobile menu closes after a link is selected, when clicking outside it, or when pressing Escape.
+- Single-column hero layout on tablet portrait and mobile screens.
+- Flexible municipality showcase and readable image captions.
+- Improved statistics, environmental record cards, quiz panels, resource cards,
+  and the AI chat layout on narrow screens.
+- Touch-friendly navigation, buttons, account forms, and chat controls.
+- Mobile-safe account and content dialogs, including safe-area spacing.
+- Improved typography and spacing for screens down to 320 pixels wide.
+- Cache version update so browsers can load the new stylesheet and service worker.
+
+HOW TO APPLY
+1. Back up the current Eco Norte folder.
+2. Extract the updated ZIP.
+3. Copy your existing .env file into the new project root. The private .env file
+   is intentionally not included in the ZIP.
+4. Keep the data folder if you need to retain existing registered accounts and
+   saved progress. The project stores these in its configured data directory.
+5. Open the extracted project folder in VS Code.
+6. Run: npm.cmd start
+7. Open: http://127.0.0.1:5501
+8. On phones, refresh the website. If an old cached version remains, close the
+   site and reopen it or perform a hard refresh.
+
+TESTED VIEWPORT TARGETS
+320x740, 360x800, 390x844, 430x932, 768x1024, 1024x768, and 1440x900.
+
+The ZIP does not contain .env or live account data. Keep both from the current
+installation when replacing the project, and back up the data directory before
+updating.

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#183D31" />
+  <meta name="description" content="A local environmental guide to Camarines Norte. Explore municipality stories, environmental records, and learning resources from across the province." />
+  <title>Eco Norte — Environmental Knowledge, Rooted in Camarines Norte</title>
+  <link rel="icon" href="assets/eco-norte-mark.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="css/styles.css?v=18" />
+</head>
+<body>
+  <div class="announcement-bar"><span class="announcement-dot"></span> A local environmental guide to Camarines Norte</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Eco Norte home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>ECO <em>NORTE</em></strong><small>CAMARINES NORTE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#profile" class="nav-link">My Profile</a>
+      <a href="#municipalities" class="nav-link">Municipalities</a>
+      <a href="#records" class="nav-link">Environmental Records</a>
+      <a href="#quiz" class="nav-link">Knowledge Check</a>
+      <a href="#emerging" class="nav-link">AI Assistant</a>
+      <a href="#resources" class="nav-link">Pocket Resources</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A LOCAL GUIDE TO OUR SHARED ENVIRONMENT</div>
+        <h1>Know our home.<br /><span>Protect our future.</span></h1>
+        <p class="hero-description">Explore the environmental stories, documented records, and learning resources of Camarines Norte — all in one place.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#records">Explore local records <span>↗</span></a>
+          <a class="text-link" href="#municipalities">Discover the province <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✳</span><span><strong>Rooted in local knowledge</strong><small>Explore all 12 municipalities of Camarines Norte</small></span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="hero-photo-wrap"><img src="assets/images/capalonga.jpg" alt="Coastal beach landscape of Capalonga, Camarines Norte" class="hero-photo" fetchpriority="high" /></div>
+        <div class="hero-photo-shade"></div>
+        <div class="hero-side-label"><span>01 / 12</span><i></i><span>CAMARINES NORTE</span></div>
+        <div class="hero-floating-card">
+          <div class="floating-card-top"><span class="mini-leaf">✳</span><span>LOCAL ENVIRONMENT</span></div>
+          <strong>One province.<br />Many stories.</strong>
+          <span class="floating-card-bottom">Discover the environment around you <b>↗</b></span>
+        </div>
+        <div class="hero-image-caption"><span class="caption-dot"></span> Coastal landscape of Capalonga, Camarines Norte</div>
+      </div>
+      <div class="hero-bottom-rule"><span>LOCAL KNOWLEDGE</span><span>12 MUNICIPALITIES</span><span>LEARN • EXPLORE • UNDERSTAND</span></div>
+    </section>
+
+    <section class="intro-strip section-shell reveal">
+      <p>The places we call home are shaped by land, water, forests, and people. <strong>Understanding them</strong> is a first step toward protecting what matters.</p>
+      <span class="intro-stamp">ECO<br />NORTE</span>
+    </section>
+
+<section class="learning-section section-shell section-pad" id="how-it-works">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-line"></span> EXPLORE ECO NORTE</div><h2>One guide.<br /><span>Many ways to learn.</span></h2></div><p>Explore local records, discover the municipalities, and build your environmental knowledge through simple, useful tools.</p></div>
+      <div class="steps-grid">
+        <article class="step-card reveal"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Discover</h3><p>Search or browse environmental records from the municipalities of Camarines Norte.</p><span class="step-foot">FIND LOCAL INFORMATION <b>↗</b></span></article>
+        <article class="step-card reveal"><span class="step-number">02</span><div class="step-icon">◉</div><h3>Learn</h3><p>Read the documented context, environmental impacts, lessons, and source information.</p><span class="step-foot">UNDERSTAND THE CONTEXT <b>↗</b></span></article>
+        <article class="step-card reveal"><span class="step-number">03</span><div class="step-icon">✳</div><h3>Review</h3><p>Use the Knowledge Check and Pocket Resources to reinforce what you have learned.</p><span class="step-foot">PUT KNOWLEDGE TO USE <b>↗</b></span></article>
+      </div>
+    </section>
+<section class="municipality-section section-shell section-pad" id="municipalities">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> A CLOSER LOOK AT OUR HOME</div><h2>One province.<br /><span>Twelve places to discover.</span></h2></div>
+        <p>Take a visual tour of the municipalities of Camarines Norte and explore the places connected to our environmental records.</p>
+      </div>
+      <div class="municipality-showcase reveal">
+        <div class="municipality-image-frame">
+          <img id="municipalityImage" src="assets/images/basud.jpg" alt="Basud, Camarines Norte" />
+          <div class="municipality-image-overlay"></div>
+          <div class="municipality-count" id="municipalityCount">01 <span>/ 12</span></div>
+          <div class="municipality-caption"><span class="caption-kicker">DISCOVER CAMARINES NORTE</span><h3 id="municipalityName">Basud</h3><p id="municipalityLocation">Basud, Camarines Norte</p><button class="municipality-quiz-link" type="button" id="municipalityQuizButton">Take this place's quiz <span>↗</span></button></div>
+          <div class="slide-controls"><button id="prevMunicipality" aria-label="Previous municipality">←</button><button id="nextMunicipality" aria-label="Next municipality">→</button></div>
+        </div>
+        <div class="municipality-side">
+          <div class="side-stat"><span class="side-stat-number">12</span><div><strong>Municipalities</strong><small>Across Camarines Norte</small></div></div>
+          <div class="slide-progress"><div class="slide-progress-track"><span id="slideProgress"></span></div><div class="slide-dots" id="slideDots" aria-label="Choose municipality slide"></div></div>
+          <p class="side-note">Every community has a part to play in protecting forests, rivers, coastlines, and other natural resources.</p>
+          <a href="#records" class="small-arrow-link">Browse local records <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section section-shell reveal" aria-label="Eco Norte at a glance">
+      <div class="stats-intro"><span class="stats-symbol">✳</span><span>THE PROJECT<br /><strong>AT A GLANCE</strong></span></div>
+      <div class="stat-item"><strong data-count="12">12</strong><span>Municipalities</span></div>
+      <div class="stat-item"><strong data-count="12">12</strong><span>Municipality-specific quizzes</span></div>
+      <div class="stat-item"><strong data-count="4">4</strong><span>Pocket resource topics</span></div>
+    </section>
+
+    <section class="records-section section-pad" id="records">
+      <div class="section-shell">
+        <div class="section-heading records-heading reveal">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> THE LOCAL RECORD</div><h2>Environmental records.<br /><span>Context you can explore.</span></h2></div>
+          <p>Explore documented environmental activities and issues from across the province. Search by municipality, topic, or keyword to find the record you need.</p>
+        </div>
+        <div class="records-toolbar reveal">
+          <label class="search-field"><span class="search-icon">⌕</span><input id="recordSearch" type="search" placeholder="Search records, issues, or keywords..." autocomplete="off" /><kbd>SEARCH</kbd></label>
+          <label class="filter-field"><span>FILTER BY MUNICIPALITY</span><select id="municipalityFilter"><option value="all">All Municipalities</option></select></label>
+        </div>
+        <div class="results-meta"><span id="recordCount">12 records</span><span>SELECT A RECORD TO LEARN MORE <b>↘</b></span></div>
+        <div class="record-grid" id="recordGrid" aria-live="polite"></div>
+        <div class="records-evidence-strip" aria-label="What each environmental record includes">
+          <div class="records-evidence-intro"><span class="panel-kicker">BEHIND EVERY RECORD</span><strong>More than a headline.<br /><em>Context you can follow.</em></strong></div>
+          <div class="records-evidence-item"><span>01</span><strong>Documented activity</strong><small>What was recorded and where it happened</small></div>
+          <div class="records-evidence-item"><span>02</span><strong>Environmental context</strong><small>Why the issue or activity matters</small></div>
+          <div class="records-evidence-item"><span>03</span><strong>Source information</strong><small>References and dates included with the record</small></div>
+          <div class="records-evidence-item"><span>04</span><strong>Before & after</strong><small>Visual comparisons where available</small></div>
+        </div>
+        <div class="no-results" id="noResults" hidden><span>⌕</span><h3>No records found</h3><p>Try another keyword or choose a different municipality.</p><button class="button button-outline" id="clearFilters">Clear filters</button></div>
+      </div>
+    </section>
+
+<section class="profile-section section-shell section-pad" id="profile" aria-labelledby="profileHeading">
+      <div class="section-heading profile-section-heading reveal">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR PERSONAL LEARNING SPACE</div><h2 id="profileHeading">Your profile.<br /><span>Your progress.</span></h2></div>
+        <p>Save your learning activity, keep track of the records and resources you have explored, and review your Knowledge Check result.</p>
+      </div>
+      <div class="profile-dashboard reveal">
+        <div class="profile-account-panel">
+          <div class="profile-account-top">
+            <div class="profile-avatar" id="profileAvatar" aria-hidden="true">G</div>
+            <div class="profile-account-copy">
+              <span class="profile-kicker">ACTIVE ACCOUNT</span>
+              <strong id="profileAccountLabel">Account: Guest</strong>
+              <small id="profileAccountNote">Create a profile to save your progress.</small>
+            </div>
+          </div>
+          <button class="button button-primary profile-switch-button" id="profileSwitchAccount" type="button">Create account / Log in <span>↗</span></button>
+          <button class="profile-logout-button" id="profileLogoutButton" type="button" hidden>Sign out</button>
+          <p class="profile-local-note"><span>ⓘ</span> Create an account to securely save your progress and access it again when you log in.</p>
+        </div>
+        <div class="profile-progress-panel">
+          <div class="profile-progress-head">
+            <div><span class="profile-kicker">ACCOUNT & APP PROGRESS</span><h3 id="profileProgressPercent">App Progress: 0%</h3></div>
+            <span class="profile-progress-total" id="profileCompletedTotal">0 / 17 completed</span>
+          </div>
+          <div class="profile-progress-track" role="progressbar" aria-label="Overall Eco Norte app progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="profileProgressBarTrack"><span id="profileProgressBar"></span></div>
+          <p class="profile-progress-details" id="profileProgressDetails">Records: 0/12 &nbsp; • &nbsp; Resources: 0/4 &nbsp; • &nbsp; Quiz: 0/1</p>
+          <div class="profile-progress-breakdown">
+            <div class="profile-progress-item"><span class="profile-progress-icon">⌕</span><div><small>ENVIRONMENTAL RECORDS</small><strong id="profileRecordsCount">0 / 12</strong></div></div>
+            <div class="profile-progress-item"><span class="profile-progress-icon">♧</span><div><small>POCKET RESOURCES</small><strong id="profileResourcesCount">0 / 4</strong></div></div>
+            <div class="profile-progress-item"><span class="profile-progress-icon">✳</span><div><small>KNOWLEDGE CHECK</small><strong id="profileQuizCount">0 / 1</strong></div></div>
+          </div>
+          <div class="profile-last-quiz" id="profileLastQuiz">No Knowledge Check result saved yet.</div>
+        </div>
+      </div>
+    </section>
+<section class="quiz-section" id="quiz">
+      <div class="section-shell quiz-layout">
+        <div class="quiz-intro reveal"><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> TEST WHAT YOU KNOW</div><h2>Knowledge<br /><span>in action.</span></h2><p>Review what you have learned about the environment of Camarines Norte and the responsible use of AI for environmental learning. Choose the best answer and explore the explanations after you submit.</p><div class="quiz-facts"><span><b>12</b> QUESTIONS</span><span><b>4 CHOICES</b> PER QUESTION</span><span><b>ENVIRONMENT + AI</b> TOPICS</span></div></div>
+        <div class="quiz-panel reveal">
+          <div class="quiz-panel-head"><div><span class="panel-kicker">CAMARINES NORTE KNOWLEDGE CHECK</span><h3>Ready to explore what you know?</h3></div><span class="quiz-badge">12 Q</span></div>
+          <p class="quiz-panel-desc">Questions cover local environmental records and responsible uses of the Eco Norte AI assistant.</p>
+          <div class="quiz-progress-wrap"><div class="quiz-progress-label"><span>YOUR PROGRESS</span><strong id="quizProgressText">0 / 12 answered</strong></div><div class="quiz-progress"><span id="quizProgressBar"></span></div></div>
+          <div class="quiz-question-list" id="quizQuestions"></div>
+          <div class="quiz-actions"><p id="quizMessage" role="status">Choose one answer for every question before submitting.</p><button class="button button-primary" id="submitQuiz">Submit answers <span>↗</span></button></div>
+          <div class="quiz-result" id="quizResult" hidden><div class="result-icon">✳</div><span class="panel-kicker">YOUR RESULT</span><strong class="result-score" id="resultScore">0 / 12</strong><h3 id="resultTitle">Keep exploring.</h3><p id="resultFeedback"></p><div class="quiz-review" id="quizReview"></div><button class="button button-outline" id="tryAgain">Try again ↻</button></div>
+        </div>
+      </div>
+      <div class="section-shell municipality-quiz-directory reveal">
+        <div class="municipality-quiz-heading"><span class="panel-kicker">LOCAL KNOWLEDGE CHALLENGES</span><h3>Every municipality has its own quiz.</h3><p>Choose a place to answer three questions based on its environmental record. Each municipality has a separate score and retry option.</p></div>
+        <div class="municipality-quiz-grid" id="municipalityQuizGrid"></div>
+      </div>
+    </section>
+
+    <section class="emerging-section section-pad" id="emerging">
+      <div class="section-shell">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-line"></span> OUR TECHNOLOGY</div><h2>Artificial intelligence<br /><span>for environmental learning.</span></h2></div><p>Eco Norte uses one emerging technology: Artificial Intelligence (AI). Its built-in AI assistant helps visitors explore environmental topics, understand local records, and ask questions in plain language.</p></div>
+        <div class="technology-grid">
+          <article class="technology-card technology-card-featured reveal">
+            <div class="technology-card-symbol"><span class="technology-number">01 / AI</span><span class="technology-icon">✳</span></div>
+            <div class="technology-card-copy">
+              <h3>Eco Norte AI Assistant</h3>
+              <p>Eco Norte uses Artificial Intelligence to answer environmental questions, explain concepts in plain language, and help visitors understand the documented environmental records of Camarines Norte.</p>
+              <p class="technology-note">AI supports learning and discovery. It does not replace field validation, official environmental assessments, or current government advisories.</p>
+            </div>
+            <span class="technology-tag">AI-POWERED LEARNING</span>
+          </article>
+        </div>
+
+        <div class="assistant-layout reveal">
+          <div class="assistant-intro">
+            <div class="assistant-kicker"><span class="assistant-pulse"></span> ECO NORTE GUIDE</div>
+            <h3>Have a question<br /><em>about the environment?</em></h3>
+            <p>Ask Eco Norte AI about local environmental records, ecology, climate, biodiversity, pollution, conservation, and other environmental topics.</p>
+            <div class="assistant-feature-list"><span><b>✓</b> AI-powered answers to environmental questions</span><span><b>✓</b> Explains topics and documented local records</span><span><b>✓</b> Designed to support environmental learning</span></div>
+          </div>
+          <div class="assistant-panel">
+            <div class="assistant-panel-head"><div class="assistant-avatar">✳</div><div class="assistant-title"><strong>Eco Norte AI</strong><span id="assistantStatus"><i></i> Getting ready…</span></div><button class="assistant-clear" id="clearAssistant" type="button">Clear chat</button></div>
+            <div class="assistant-messages" id="assistantMessages" role="log" aria-live="polite" aria-label="Conversation with Eco Norte AI"><div class="chat-message assistant-message"><div class="chat-bubble">Hello! I am Eco Norte AI. Ask me about Camarines Norte environmental records, local ecosystems, climate science, pollution, biodiversity, or sustainability.</div></div></div>
+            <div class="assistant-suggestions" aria-label="Suggested questions"><button type="button" data-suggestion="How does climate change affect mangrove ecosystems?">Climate change and mangroves</button><button type="button" data-suggestion="How can AI help people understand forest conservation?">AI and forest conservation</button><button type="button" data-suggestion="What is the difference between weather and climate?">Weather vs. climate</button></div>
+            <form class="assistant-form" id="assistantForm"><label class="visually-hidden" for="assistantInput">Ask an environmental question</label><input id="assistantInput" name="question" type="text" maxlength="1200" placeholder="Ask any environmental question..." autocomplete="off" required /><button class="assistant-send" type="submit" aria-label="Send question">↑</button></form>
+            <p class="assistant-disclaimer">An internet connection is required to use the AI assistant. Do not enter private information. For recent laws, advisories, and local incidents, verify answers with current official sources.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="resources-section section-shell section-pad" id="resources">
+      <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-line"></span> POCKET RESOURCES</div><h2>Learn a little.<br /><span>Make a difference.</span></h2></div><p>Review helpful environmental practices and learn how everyday choices can support the places where we live.</p></div>
+      <div class="resource-grid" id="resourceGrid"></div>
+      <div class="resources-foot reveal"><span>FOUR TOPICS TO EXPLORE</span><span>OPEN A TOPIC TO READ MORE <b>↗</b></span></div>
+    </section>
+
+    <section class="closing-section">
+      <div class="section-shell closing-inner reveal"><div class="closing-mark">✳</div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> OUR HOME, OUR RESPONSIBILITY</div><h2>Learn locally.<br /><span>Protect what matters.</span></h2><p>Understanding our environment is a meaningful first step toward caring for it.</p><a class="button button-light" href="#top">Back to top <span>↑</span></a><div class="closing-watermark">ECO NORTE</div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell"><a class="brand footer-brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span class="brand-copy"><strong>ECO <em>NORTE</em></strong><small>CAMARINES NORTE</small></span></a><p>Environmental Guide to Camarines Norte</p><span class="footer-right">DESIGNED FOR LOCAL LEARNING <b>✳</b></span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="content-modal" id="contentModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js?v=10"></script>
+  <script src="js/app.js?v=16"></script>
+</body>
+</html>

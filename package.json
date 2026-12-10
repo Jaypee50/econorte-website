@@ -1,0 +1,12 @@
+{
+  "name": "econorte-website",
+  "version": "10.0.0",
+  "private": true,
+  "description": "Eco Norte environmental learning website with username/password accounts, server-saved learning progress, municipality quizzes, and a secure AI assistant",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
